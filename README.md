@@ -1,2 +1,3 @@
-# al-muslim-app
-Privacy policy and support page of the Al-Muslim app
+# Al-Muslim: Prayer & Quran
+
+Privacy policy and support page: https://hazemkhalil77.github.io/al-muslim-app/
